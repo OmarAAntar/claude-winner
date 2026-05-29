@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-winner"
+version = "1.0.0"
+description = "Winning-product validator for Claude Code"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+]
+
+[project.scripts]
+winner-math = "scripts.product_math:main"
+winner-fetch = "scripts.fetch_product:main"
+winner-search = "scripts.search_market:main"

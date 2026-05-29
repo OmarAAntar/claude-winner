@@ -1,0 +1,24 @@
+{
+  "name": "claude-winner",
+  "version": "1.0.0",
+  "description": "Winning-product validator. Paste an AliExpress/Alibaba/Shopify link, answer a few numbers, and get a 0-100 WINNER/TESTABLE/RISKY/PASS verdict backed by real margin math, global competitor prices, and local availability.",
+  "author": "OmarAAntar",
+  "license": "MIT",
+  "category": "ecommerce",
+  "skills": [
+    "winner"
+  ],
+  "commands": [
+    "/winner"
+  ],
+  "dependencies": {
+    "python": ">=3.10",
+    "pip": [
+      "requests>=2.31",
+      "beautifulsoup4>=4.12",
+      "lxml>=5.0"
+    ]
+  },
+  "install_script": "install.sh",
+  "homepage": "https://github.com/OmarAAntar/claude-winner"
+}
